@@ -1,0 +1,965 @@
+@font-face {
+    font-family: "Diable";
+    src: url("../fonts/ROUGH-STROKE.ttf");
+}
+
+body{
+    background-color: rgb(24, 24, 24);
+    color:white;
+
+}
+
+#chanson{
+    position: relative;
+    bottom: -250px;
+    left: 115px;
+    opacity: 50%;
+    scale: 0.5;
+}
+
+.title{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: rgb(194, 194, 194);
+    margin: auto;
+    top: 20px;
+}
+
+.scene{
+    position: relative;
+    width: 800px;
+    height: 600px;
+    margin: 24px auto;
+    background:url("../image/Le_Diable.jpg")center/cover;
+}
+#situation{
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 20px;
+    text-align: center;
+    background-color: rgba(94, 94, 94, 0.452);
+    padding: 12px 16px;
+    color: rgb(192, 192, 192);
+}
+
+#Debut{
+    color:rgb(212, 0, 0);
+}
+
+.option1 {
+    position: relative;
+    width: 35px;
+    height: 200px;
+    background-color: #ffffff00;
+    transition: 0.3s;
+    display: block;
+    border-radius: 30px;
+    left: 375px;
+    bottom: 210px;
+}
+
+.option1:hover {
+    background-color: #6e000086;
+    cursor: pointer;
+}
+
+/*Début du Scène 1 */
+
+#cathedral_musique{
+    position: relative;
+    margin: auto;
+    left: 295px;
+    top: 400px;
+}
+
+.scene1{
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    margin: 24px auto;
+    background:url("../image/Cathedral_interieur.jpg")center/cover;
+}
+
+#Porte{
+    color: brown;
+}
+
+#situation_1{
+    position: absolute;
+    left: 200px;
+    right: 25px;
+    bottom: 5px;
+    text-align: center;
+    background-color: rgba(68, 35, 21, 0.452);
+    color: rgb(202, 202, 202);
+    padding: 12px 10px;
+    width: 60%;
+    scale: 125%;
+}
+
+.Lieu{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: rgb(161, 161, 161);
+    margin: auto;
+    top: 50px;
+    scale: 120%;
+}
+
+#histoire_1{
+    position: relative;
+    text-align: center;
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(190, 190, 190);
+    top: 575px;
+    padding: 15px;
+    background-color: rgb(54, 54, 54);
+}
+
+.Porte_interactive{
+    position: relative;
+    width: 135px;
+    height: 200px;
+    background-color: #ffffff00;
+    transition: 0.3s;
+    display: block;
+    left: 442px;
+    top: 110px;
+}
+
+.Porte_interactive:hover{
+    background-color: #1a0d0086;
+    cursor: pointer;
+}
+
+#reculer_1{
+    position: relative;
+    text-decoration: underline;
+    color: red;
+    width: 63px;
+    left: 25px;
+    bottom: 315px;
+}
+
+/*Début du Scène 2 */
+
+.La_renconte{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    font-family:"Diable";
+    color: rgb(175, 0, 0);
+    margin: auto;
+    top: 50px;
+    left:  450px;
+    scale: 120%;
+}
+
+#reculer_2{
+    position: relative;
+    text-decoration: underline;
+    color: red;
+    width: 63px;
+    left: 620px;
+    bottom: 520px;
+}
+
+#histoire_2{
+    position: relative;
+    text-align: center;
+    margin:auto;
+    background-color: rgb(58, 58, 58);
+    color: rgb(255, 255, 255);
+    padding: 15px;
+    bottom: 510px;
+    width: 350px;
+    left: 450px;
+    scale: 120%;
+}
+/* Choisir Pride */
+
+#Pride{
+    color: rgb(163, 163, 163);
+}
+
+#Choisir_Pride{
+    position: absolute;
+    left: 70px;
+    right: 25px;
+    bottom: 5px;
+    text-align: center;
+    background-color: rgba(80, 80, 80, 0.452);
+    color: rgb(223, 223, 223);
+    padding: 12px 10px;
+    width: 60%;
+    scale: 150%;
+}
+
+
+#histoire_2_Pride{
+    position: relative;
+    text-align: center;
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(190, 190, 190);
+    top: 575px;
+    padding: 15px;
+    background-color: rgb(54, 54, 54);
+}
+
+.Pride{
+    position: relative;
+    width: 400px;
+    height: 600px;
+    left: 300px;
+    top: 50px;
+    background:url("../image/Pride.jpg")center/cover;
+}
+.Choisir_Pride{
+    position: relative;
+    width: 300px;
+    height: 500px;
+    background-color: #3d3d3d00;
+    transition: 0.3s;
+    display: block;
+    left: 55px;
+    bottom: 83px;
+}
+
+.Choisir_Pride:hover{
+    background-color: #2c2c2c86;
+    cursor: pointer;
+}
+
+/* Choisir Lust */
+
+#lust{
+    color: rgb(165, 165, 165);
+}
+
+#Choisir_Lust{
+    position: absolute;
+    left: 70px;
+    right: 25px;
+    bottom: 5px;
+    text-align: center;
+    background-color: rgba(158, 158, 158, 0.452);
+    color: rgb(255, 255, 255);
+    padding: 12px 10px;
+    width: 60%;
+    scale: 150%;
+}
+
+#histoire_2_Lust{
+    position: relative;
+    text-align: center;
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(190, 190, 190);
+    top: 610px;
+    padding: 15px;
+    background-color: rgb(54, 54, 54);
+}
+
+.Lust{
+    position: relative;
+    width: 400px;
+    height: 600px;
+    left: 1200px;
+    bottom: 1150px;
+    background:url("../image/Lust.jpg")center/cover;
+}
+
+.Choisir_Lust{
+    position: relative;
+    width: 300px;
+    height: 500px;
+    background-color: #3d3d3d00;
+    transition: 0.3s;
+    display: block;
+    left: 55px;
+    bottom: 50px;
+}
+
+.Choisir_Lust:hover{
+    background-color: #2c2c2c86;
+    cursor: pointer;
+}
+
+/*Aventurer seul */
+
+#Seul{
+    color: rgb(163, 163, 163);
+}
+
+#Choisir_Seul{
+    position: absolute;
+    left: 70px;
+    right: 25px;
+    bottom: 5px;
+    text-align: center;
+    background-color: rgba(80, 80, 80, 0.452);
+    color: rgb(223, 223, 223);
+    padding: 12px 10px;
+    width: 60%;
+    scale: 150%;
+}
+
+#histoire_2_Seul{
+    position: relative;
+    text-align: center;
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    color: rgb(190, 190, 190);
+    top: 614px;
+    padding: 15px;
+    background-color: rgb(54, 54, 54)
+}
+
+.Seul{
+    position: relative;
+    width: 400px;
+    height: 600px;
+    left: 755px;
+    bottom: 175px;
+    background:url("../image/Couloir_cathedral.jpg")center/cover;
+}
+
+.Choisir_Seul{
+    position: relative;
+    width: 400px;
+    height: 600px;
+    background-color: #3d3d3d00;
+    transition: 0.3s;
+    display: block;
+    bottom: 48px;
+}
+
+.Choisir_Seul:hover{
+    background-color: #ffb01c3a;
+    cursor: pointer;
+}
+
+
+/*Debut du Scène 3 */
+/* Choix: Pride */
+
+
+.Le_chemin_de_lorgueil{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: rgb(199, 199, 199);
+    background-color: rgba(0, 7, 99, 0.5);
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 450px;
+    padding: 5px;
+    scale: 150%;
+    top: 20px;
+}
+
+#Chanson_Pride{
+    position: relative;
+    left:  285px;
+    top: 78px;
+    opacity: 100%;
+}
+
+.scene_Pride{
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    margin: 24px auto;
+    background:url("../image/Pride_papier.jpg")center/cover;
+}
+#situation_Pride{
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 10px;
+    text-align: center;
+    background-color: rgba(94, 94, 94, 0.452);
+    padding: 12px 16px;
+    color: rgb(192, 192, 192);
+    font-size: 200%;
+}
+
+#histoire_Pride{
+    position: relative;
+    margin: auto;
+    top: 250px;
+    background-color: rgba(2, 0, 31, 0.774);
+    width: 750px;
+    padding: 15px;
+    scale: 120%;
+    color: rgb(179, 179, 179);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Accepter Pride */
+
+.Choix_accept_Pride{
+    position: relative;
+    text-align: center;
+    width: 200px;
+    height: 100px;
+    background-color: #1900ff6e;
+    transition: 0.5s;
+    display: block;
+    left: 150px;
+    top: 260px;
+    scale: 75%;
+    color: #dd0000;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Choix_accept_Pride:hover{
+    background-color: #dd0000;
+    color:#0026ff;
+    cursor: pointer;
+}
+
+/* Rejeter Pride */
+
+.Choix_rejet_Pride{
+    position: relative;
+    text-align: center;
+    width: 200px;
+    height: 100px;
+    background-color:#dd0000;
+    transition: 0.5s;
+    display: block;
+    left: 625px;
+    top: 140px;
+    scale: 75%;
+    color:  #0026ff ;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Choix_rejet_Pride:hover{
+    background-color: #1900ff6e;
+    color: #dd0000;
+    cursor: pointer;
+}
+
+#Chanson_Pride_Fin{
+    position: relative;
+    left:  285px;
+    top: 78px;
+    opacity: 30%;
+}
+
+/* Pride fin */
+
+.scene_Pride_Fin{
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    margin: 24px auto;
+    background:url("../image/Pride_Fin.jpg")center/cover;
+}
+
+.Le_chemin_de_lorgueil_Fin{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: rgb(128, 128, 128);
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 450px;
+    padding: 5px;
+    scale: 150%;
+    top: 20px;
+}
+
+.Pride_Recommencer{
+    position: relative;
+    text-align: center;
+    width: 500px;
+    height: 100px;
+    background-color: #b30000;
+    transition: 0.5s;
+    display: block;
+    left: 245px;
+    top: 260px;
+    scale: 75%;
+    color: #580000;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Pride_Recommencer:hover{
+    background-color: #009721;
+    color:#00490a;
+    cursor: pointer;
+    border-radius: 75px;
+}
+
+/* Choix: Lust */
+
+.Le_chemin_de_Luxure{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: rgb(199, 199, 199);
+    background-color: rgba(194, 0, 0, 0.5);
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 450px;
+    padding: 5px;
+    scale: 150%;
+    top: 20px;
+}
+
+#Chanson_Lust{
+    position: relative;
+    left:  610px;
+    top: 147px;
+    opacity: 100%;
+}
+
+.scene_Lust{
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    margin: 24px auto;
+    background:url("../image/Mirroir_Lust.jpg")center/cover;
+}
+#situation_Lust{
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 10px;
+    text-align: center;
+    background-color: rgba(63, 63, 63, 0.452);
+    padding: 12px 16px;
+    color: rgb(192, 192, 192);
+    font-size: 200%;
+}
+
+#histoire_Lust{
+    position: relative;
+    margin: auto;
+    top: 475px;
+    background-color: rgba(163, 0, 0, 0.774);
+    width: 750px;
+    padding: 15px;
+    scale: 120%;
+    color: rgb(179, 179, 179);
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Accepter Lust */
+
+.Choix_accept_Lust{
+    position: relative;
+    text-align: center;
+    width: 200px;
+    height: 100px;
+    background-color: #1900ff6e;
+    transition: 0.5s;
+    display: block;
+    left: 150px;
+    top: 495px;
+    scale: 75%;
+    color: #dd0000;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Choix_accept_Lust:hover{
+    background-color: #dd0000;
+    color:#0026ff;
+    cursor: pointer;
+}
+
+/* Rejeter Lust */
+
+.Choix_rejet_Lust{
+    position: relative;
+    text-align: center;
+    width: 200px;
+    height: 100px;
+    background-color:#dd0000;
+    transition: 0.5s;
+    display: block;
+    left: 625px;
+    top: 375px;
+    scale: 75%;
+    color:  #0026ff ;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Choix_rejet_Lust:hover{
+    background-color: #1900ff6e;
+    color: #dd0000;
+    cursor: pointer;
+}
+
+/* Lust fin */
+
+#histoire_Lust_Fin{
+    position: relative;
+    margin: auto;
+    top: 240px;
+    background-color: rgba(163, 0, 0, 0.774);
+    width: 750px;
+    padding: 15px;
+    scale: 120%;
+    color: rgb(179, 179, 179);
+    font-family: Arial, Helvetica, sans-serif;
+}
+#Chanson_Lust_Fin{
+    position: relative;
+    left:  285px;
+    top: 78px;
+    opacity: 25%;
+}
+
+.scene_Lust_Fin{
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    margin: 24px auto;
+    background:url("../image/Lust_fin.jpg")center/cover;
+}
+
+.Le_chemin_de_Luxure_Fin{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: rgb(204, 204, 204);
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 450px;
+    padding: 5px;
+    scale: 150%;
+    top: 20px;
+}
+
+.Lust_Recommencer{
+    position: relative;
+    text-align: center;
+    width: 500px;
+    height: 100px;
+    background-color: #b30000;
+    transition: 1s;
+    display: block;
+    left: 245px;
+    top: 260px;
+    scale: 75%;
+    color: #580000;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Lust_Recommencer:hover{
+    background-color: #009721;
+    color:#00490a;
+    cursor: pointer;
+    border-radius: 75px;
+}
+
+/* Aventure Seul */
+
+.Le_chemin_Seul{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: rgba(255, 238, 0, 0.815);
+    background-color: rgba(0, 162, 255, 0.5);
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 450px;
+    padding: 5px;
+    scale: 150%;
+    top: 20px;
+}
+
+.scene_Seul{
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    margin: 24px auto;
+    background:url("../image/paysage.jpg")center/cover;
+}
+#situation_Seul{
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 10px;
+    text-align: center;
+    background-color: rgba(63, 63, 63, 0.452);
+    padding: 12px 16px;
+    color: rgb(192, 192, 192);
+    font-size: 200%;
+}
+
+#histoire_Seul{
+    position: relative;
+    margin: auto;
+    top: 300px;
+    background-color: rgba(0, 130, 182, 0.774);
+    width: 750px;
+    padding: 15px;
+    scale: 120%;
+    color: rgb(179, 179, 179);
+    font-family:monospace
+}
+
+/* Avancer */
+
+.Choix_Avancer{
+    position: relative;
+    text-align: center;
+    width: 200px;
+    height: 100px;
+    background-color: #1900ff6e;
+    transition: 0.5s;
+    display: block;
+    left: 150px;
+    top: 325px;
+    scale: 75%;
+    color: #dd0000;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Choix_Avancer:hover{
+    background-color: #dd0000;
+    color:#0026ff;
+    cursor: pointer;
+}
+
+/* Retourner */
+
+.Choix_reconciderer{
+    position: relative;
+    text-align: center;
+    width: 200px;
+    height: 100px;
+    background-color:#dd0000;
+    transition: 0.5s;
+    display: block;
+    left: 625px;
+    top: 205px;
+    scale: 75%;
+    color:  #0026ff ;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Choix_reconciderer:hover{
+    background-color: #1900ff6e;
+    color: #dd0000;
+    cursor: pointer;
+}
+
+#Chanson_Seul{
+    position: relative;
+    left:  85px;
+    top: 105px;
+    opacity: 30%;
+}
+
+/* La porte */
+
+.La_Porte{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: rgba(255, 238, 0, 0.815);
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 450px;
+    padding: 5px;
+    scale: 150%;
+    top: 20px;
+}
+
+.scene_Porte{
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    margin: 24px auto;
+    background:url("../image/Porte_magique_fermer.jpg")center/cover;
+}
+#situation_Porte{
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 10px;
+    text-align: center;
+    padding: 12px 16px;
+    color: rgb(255, 255, 255);
+    font-size: 200%;
+}
+
+#histoire_Porte{
+    position: relative;
+    margin: auto;
+    top: 405px;
+    background-color: rgba(0, 130, 182, 0.774);
+    width: 750px;
+    padding: 15px;
+    scale: 120%;
+    color: rgb(231, 231, 231);
+    font-family:monospace
+}
+
+/* Ouvrir la porte */
+
+.Choix_Ouvrir{
+    position: relative;
+    text-align: center;
+    width: 400px;
+    height: 100px;
+    background-color: #5900ff6e;
+    transition: 5s;
+    display: block;
+    left: 285px;
+    top: 425px;
+    scale: 100%;
+    color: #dd0000;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Choix_Ouvrir:hover{
+    background-color: #00cfd6;
+    color:#edff4d;
+    cursor: pointer;
+    border-radius: 100px;
+}
+
+#Chanson_Porte{
+    position: relative;
+    left:  455px;
+    top: 235px;
+    opacity: 0%;
+}
+
+/* La Fin */
+
+.La_Fin{
+    position: relative;
+    align-items: center; 
+    justify-content: center; 
+    text-align: center;
+    color: rgba(255, 238, 0, 0.815);
+    margin: auto;
+    font-family:'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+    width: 450px;
+    padding: 5px;
+    scale: 150%;
+    top: 20px;
+}
+
+.scene_Fin{
+    position: relative;
+    width: 1000px;
+    height: 600px;
+    margin: 24px auto;
+    background:url("../image/Porte_magique_overt.jpg")center/cover;
+}
+#situation_Fin{
+    position: absolute;
+    left: 20px;
+    right: 20px;
+    bottom: 10px;
+    text-align: center;
+    padding: 12px 16px;
+    color: rgb(255, 255, 255);
+    font-size: 200%;
+}
+
+#histoire_Fin{
+    position: relative;
+    margin: auto;
+    top: 405px;
+    background-color: rgba(0, 130, 182, 0.774);
+    width: 750px;
+    padding: 15px;
+    scale: 120%;
+    color: rgb(231, 231, 231);
+    font-family:monospace
+}
+
+/* Avancer */
+
+.Raviver{
+    position: relative;
+    text-align: center;
+    width: 400px;
+    height: 100px;
+    background-color:#00cfd6;
+    transition: 5s;
+    display: block;
+    left: 285px;
+    top: 425px;
+    scale: 100%;
+    color:#edff4d;
+    padding: 10px;
+    font-size: 200%;
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    padding: 10px;
+    border-radius: 25px;
+}
+
+.Raviver:hover{
+    background-color: #00b80f;
+    color:#ffa012;
+    cursor: pointer;
+    border-radius: 100px;
+}
+
+#Chanson_Fin{
+    position: relative;
+    left:  455px;
+    top: 235px;
+    opacity: 0%;
+}
